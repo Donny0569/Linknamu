@@ -24,7 +24,7 @@ export default function Profile({ name, bio, imageUrl }: ProfileProps) {
         )}
       </div>
       <div>
-        <h1 className="text-lg font-semibold text-neutral-900 dark:text-neutral-50">
+        <h1 className="text-lg font-bold text-neutral-900 dark:text-neutral-50">
           {name}
         </h1>
         <p className="mt-1 text-sm text-neutral-500 dark:text-neutral-400">
