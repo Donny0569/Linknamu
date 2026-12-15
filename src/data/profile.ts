@@ -15,7 +15,7 @@ export type LinkItem = {
 };
 
 export const profile: Profile = {
-  name: "강동현",
+  name: "강동팔",
   bio: "세계 최강 바이브 코더",
 };
 
